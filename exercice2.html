@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechNova Solutions | Consultoria de TI</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Menu de Navegação -->
+    <header class="navbar">
+        <div class="logo">TechNova</div>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="#home">Início</a></li>
+                <li><a href="#produtos">Serviços</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Tela Inicial (Home) -->
+    <section id="home" class="hero-section">
+        <div class="hero-content">
+            <h1>Transformação Digital para o seu Negócio</h1>
+            <p>Criamos soluções tecnológicas personalizadas para acelerar o crescimento da sua empresa.</p>
+            <a href="#produtos" class="btn-primary">Conhecer Serviços</a>
+        </div>
+    </section>
+
+    <!-- Tela de Produtos / Serviços -->
+    <section id="produtos" class="services-section">
+        <h2>Nossos Serviços</h2>
+        <div class="services-container">
+            <div class="service-card">
+                <h3>Desenvolvimento Web</h3>
+                <p>Criação de sites institucionais, e-commerces e landing pages modernas e responsivas.</p>
+            </div>
+            <div class="service-card">
+                <h3>Cloud Computing</h3>
+                <p>Migração e gerenciamento de infraestrutura em nuvem com total segurança.</p>
+            </div>
+            <div class="service-card">
+                <h3>Consultoria de TI</h3>
+                <p>Otimização de processos tecnológicos e suporte estratégico para sua equipe.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tela de Contato -->
+    <section id="contato" class="contact-section">
+        <h2>Fale Conosco</h2>
+        <p>Preencha o formulário abaixo e entraremos em contato o mais rápido possível.</p>
+        <form class="contact-form" onsubmit="event.preventDefault(); alert('Mensagem enviada com sucesso!');">
+            <input type="text" placeholder="Seu Nome" required>
+            <input type="email" placeholder="Seu E-mail" required>
+            <textarea placeholder="Sua Mensagem" rows="5" required></textarea>
+            <button type="submit" class="btn-submit">Enviar Mensagem</button>
+        </form>
+    </section>
+
+    <!-- Rodapé -->
+    <footer class="footer">
+        <p>&copy; 2026 TechNova Solutions. Todos os direitos reservados.</p>
+        <p>Desenvolvido para o Exercício 01 de Front-End.</p>
+    </footer>
+
+</body>
+</html>
